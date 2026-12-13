@@ -128,8 +128,7 @@ musteri-kaybi-analizi/
 ### Seçenek 2: Yerel bilgisayar
 ```bash
 # 1) Depoyu klonlayın
-git clone https://github.com/<kullanici-adi>/musteri-kaybi-analizi.git
-cd musteri-kaybi-analizi
+git clone https://github.com/Berjinverse/musteri-kaybi-analizi.git
 
 # 2) (Önerilir) Sanal ortam oluşturun
 python -m venv venv
